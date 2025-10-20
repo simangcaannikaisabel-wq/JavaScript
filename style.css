@@ -1,0 +1,41 @@
+*{
+    margin: 0px;
+    padding: 0;
+    text-align: center;
+}
+
+body{
+    background-color: lightslategrey;
+    margin: 20px;
+}
+
+.Header{
+    text-align: center;
+    padding: 60px;
+}
+
+.Header h1{
+    background-color: lightblue;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.Content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.cont1, .cont2, .cont3{
+    background-color: lightcyan;
+    padding: 20px;
+    box-shadow: 5px 5px 5px 0px black;
+    border-radius: 5px;
+}
+
+button{
+    padding: 8px;
+    margin-top: 15px;
+}
+
